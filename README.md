@@ -38,10 +38,10 @@ There are two profiles, and you can add your own:
 
 ### 1. Add the package
 
-It is in a private repository, so point Composer to it first. You need read access to it on GitHub:
+It is not on Packagist, so point Composer to its repository first:
 
 ```bash
-composer config repositories.db-gate vcs git@github.com:nasser34ml/laravel-db-gate.git
+composer config repositories.db-gate vcs https://github.com/nasser34ml/laravel-db-gate.git
 composer require 34ml/laravel-db-gate:^0.1 laravel/mcp
 ```
 
